@@ -286,3 +286,4 @@ AquaSentinel AI is an educational and research-oriented prototype using syntheti
 ---
 
 **AquaSentinel AI — Turning Water Quality Data into Environmental Intelligence.**
+Unleash The Unlimit
